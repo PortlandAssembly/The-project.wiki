@@ -1,5 +1,3 @@
-# Home
-
 -- Project description TBD --
 
 
