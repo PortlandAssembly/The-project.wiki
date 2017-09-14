@@ -1,4 +1,4 @@
-[project name] is an application to allow for the deployment of a rapid response network via text SMS/MMS. The goal is to provide a public number that can be given out while still having a structure in place to verify the information that is being received before creating a notification to a wide audience. 
+Heyer Alerta is an application to allow for the deployment of a rapid response network via text SMS/MMS. The goal is to provide a public number that can be given out while still having a structure in place to verify the information that is being received before creating a notification to a wide audience. 
 
 # Overview
 The usage model requires users for three roles:
