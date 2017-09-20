@@ -1,5 +1,5 @@
 The following documentation is a listing of all routes defined in the
-application's REST API, and should be kept upto date with changes in the
+application's REST API, and should be kept up to date with changes in the
 application.
 
 - **GET** `/`   
@@ -8,7 +8,7 @@ application.
 - **GET** `/api/user`  
   Returns the user record of the current user.
 
-- **GET** `/api/users` 
+- **GET** `/api/users`  
   Returns a JSON resource containing all users in the system.
 
 - **POST** `/api/create_user`  
@@ -27,7 +27,7 @@ application.
   Returns a JSON resource containing all messages in the application history.
 
 - **POST** `/api/message`  
-  Recieves a new incoming message from a Twilio webhook.
+  Receives a new incoming message from a Twilio webhook.
 
 - **GET** `/api/tags`  
   Returns all tags defined in the system.
@@ -38,7 +38,7 @@ application.
 - **POST** `/api/tag/<int:tag_id>`  
   Updates a tag, given its ID.
 
-- **DELETE** `/api/tag/<int:tag_id>` 
+- **DELETE** `/api/tag/<int:tag_id>`  
   Deletes a tag, given its ID.
 
 - **POST** `/api/outgoing`  
